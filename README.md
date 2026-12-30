@@ -39,7 +39,7 @@ pip install tensor-layouts
 For visualization support:
 
 ```bash
-pip install tensor-layouts[viz]
+pip install "tensor-layouts[viz]"
 ```
 
 ## Quick Start
@@ -149,7 +149,7 @@ Supported targets: Intel AMX tile matrix-multiply instructions
 
 ## Visualization
 
-With `pip install tensor-layouts[viz]`:
+With `pip install "tensor-layouts[viz]"`:
 
 ```python
 from tensor_layouts import Layout, Swizzle
