@@ -66,7 +66,7 @@ try:
 except ImportError as _viz_dep_err:
     raise ImportError(
         "tensor_layouts.viz requires matplotlib (and numpy). "
-        "Install with `pip install tensor-layouts[viz]`."
+        "Install with `pip install \"tensor-layouts[viz]\"`."
     ) from _viz_dep_err
 
 # Default to the Agg (non-interactive) backend for plain Python runs.

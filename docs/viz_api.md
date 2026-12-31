@@ -27,7 +27,7 @@ SOFTWARE.
 This document covers the `tensor_layouts.viz` module for drawing layouts,
 swizzle comparisons, MMA atoms, and more.
 
-Requires: `pip install tensor-layouts[viz]` (adds matplotlib).
+Requires: `pip install "tensor-layouts[viz]"` (adds matplotlib).
 
 For runnable examples see [`examples/viz.py`](../examples/viz.py)
 and the Jupyter notebook [`examples/viz.ipynb`](../examples/viz.ipynb).
